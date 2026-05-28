@@ -1,0 +1,57 @@
+/* Estilos de la aplicación principal */
+.app {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.main-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    overflow: hidden;
+}
+
+.chat-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 800px;
+    height: calc(100vh - 80px);
+    background: var(--bg-secondary);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+}
+
+.input-area {
+    border-top: 1px solid var(--border);
+    background: var(--bg-secondary);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .main-content {
+        padding: 0.5rem;
+    }
+    
+    .chat-wrapper {
+        height: calc(100vh - 70px);
+        border-radius: var(--radius-md);
+    }
+}
+
+@media (max-width: 480px) {
+    .main-content {
+        padding: 0;
+    }
+    
+    .chat-wrapper {
+        height: 100vh;
+        border-radius: 0;
+    }
+}

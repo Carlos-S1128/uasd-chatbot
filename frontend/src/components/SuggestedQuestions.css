@@ -1,0 +1,112 @@
+.suggested-questions {
+    padding: 0.5rem 1rem 0;
+}
+
+/* Pestañas de categorías */
+.categories-tabs {
+    display: flex;
+    gap: 0.3rem;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.categories-tabs::-webkit-scrollbar {
+    display: none;
+}
+
+.category-tab {
+    padding: 0.35rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    background: var(--bg-secondary);
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: var(--transition);
+}
+
+.category-tab:hover:not(:disabled) {
+    background: var(--bg-primary);
+    border-color: var(--primary-light);
+}
+
+.category-tab.active {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+.category-tab:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Preguntas en chips */
+.questions-scroll {
+    display: flex;
+    gap: 0.5rem;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+    scrollbar-width: thin;
+    -ms-overflow-style: none;
+}
+
+.questions-scroll::-webkit-scrollbar {
+    height: 4px;
+}
+
+.questions-scroll::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 2px;
+}
+
+.question-chip {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.2rem;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--bg-secondary);
+    cursor: pointer;
+    transition: var(--transition);
+    white-space: nowrap;
+    min-width: fit-content;
+    max-width: 250px;
+    text-align: left;
+}
+
+.question-chip:hover:not(:disabled) {
+    background: #eaf2f8;
+    border-color: var(--primary-light);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+}
+
+.question-chip:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.question-chip:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.chip-category {
+    font-size: 0.6rem;
+    font-weight: 600;
+    color: var(--primary-light);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.chip-text {
+    font-size: 0.8rem;
+    color: var(--text-primary);
+    line-height: 1.3;
+}
